@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8f9fa;
+  --foreground: #171717;
+  
+  /* Semantic color palette for executive dashboard */
+  --color-positive: #10b981;
+  --color-warning: #f59e0b;
+  --color-critical: #ef4444;
+  --color-neutral: #6b7280;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a;
+    --foreground: #f1f5f9;
+    --color-positive: #059669;
+    --color-warning: #d97706;
+    --color-critical: #dc2626;
+    --color-neutral: #9ca3af;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Premium dashboard cards with enhanced shadows */
+.card-premium {
+  @apply bg-white dark:bg-slate-900 rounded-xl border border-gray-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow;
+}
+
+/* Executive dashboard grid with responsive columns */
+.dashboard-grid {
+  @apply grid gap-4;
+}
+
+.dashboard-grid-2 {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4;
+}
+
+.dashboard-grid-3 {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4;
+}
+
+.dashboard-grid-4 {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4;
+}
+
+/* Semantic color utilities */
+.health-positive {
+  @apply text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-900/20;
+}
+
+.health-warning {
+  @apply text-amber-600 dark:text-amber-400 bg-amber-50 dark:bg-amber-900/20;
+}
+
+.health-critical {
+  @apply text-red-600 dark:text-red-400 bg-red-50 dark:bg-red-900/20;
+}
+
+.health-neutral {
+  @apply text-gray-600 dark:text-gray-400 bg-gray-50 dark:bg-gray-900/20;
+}
+
+/* Animation classes for executive dashboard */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.3s ease-out;
+}
+
+/* Staggered animation helper - CSS custom properties instead of SCSS */
+.animate-delay-1 {
+  animation-delay: 0.1s;
+}
+
+.animate-delay-2 {
+  animation-delay: 0.2s;
+}
+
+.animate-delay-3 {
+  animation-delay: 0.3s;
+}
+
+.animate-delay-4 {
+  animation-delay: 0.4s;
+}
+
+.animate-delay-5 {
+  animation-delay: 0.5s;
+}
+
+.animate-delay-6 {
+  animation-delay: 0.6s;
+}
+
+.animate-delay-7 {
+  animation-delay: 0.7s;
+}
+
+.animate-delay-8 {
+  animation-delay: 0.8s;
+}
+
+.animate-delay-9 {
+  animation-delay: 0.9s;
+}
+
+.animate-delay-10 {
+  animation-delay: 1s;
+}
